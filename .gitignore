@@ -1,0 +1,9 @@
+*
+!*/
+!*.py
+!README.md
+!.gitignore
+.venv/
+repo/
+学生包/
+student_package/
